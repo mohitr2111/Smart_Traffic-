@@ -4,13 +4,11 @@ A production-ready, highly responsive frontend MVP for the SmartTraffic Delhi NC
 
 ## 📸 Screenshots
 
-*(Add your screenshots here by replacing the files in the `Public` folder)*
-
 ### Live Monitoring Dashboard
-![Live Dashboard](./Public/dashboard.png)
+![Live Dashboard](./Public/Dashboard.png)
 
 ### Route AI & Comparison
-![Route AI](./Public/route-ai.png)
+![Route AI](./Public/Route_image.png)
 
 ---
 
